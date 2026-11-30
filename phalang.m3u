@@ -1,82 +1,26 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7hydx0qdyj/image/small" group-title="⚽ BÓNG ĐÁ" , 17:30 30/11 ⚽ 🔥 Sreenidi Deccan vs Gokulam Kerala FC (BLV LÝ LẠNH LÙNG) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/285101bc5c744c3ebca1b62c5f5aa813/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7hydx0qdyj/image/small" group-title="⚽ BÓNG ĐÁ" , 17:30 30/11 ⚽ 🔥 Sreenidi Deccan vs Gokulam Kerala FC (BLV LÝ LẠNH LÙNG) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/285101bc5c744c3ebca1b62c5f5aa813/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zh3jo9ql07/image/small" group-title="⚽ BÓNG ĐÁ" , 19:30 30/11 ⚽ 🔥 Croatia U17 vs Uruguay U17 (BLV LÝ LONG) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/59ce596912e54c1aafa75e70deac2e7b/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zh3jo9ql07/image/small" group-title="⚽ BÓNG ĐÁ" , 19:30 30/11 ⚽ 🔥 Croatia U17 vs Uruguay U17 (BLV LÝ LONG) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/59ce596912e54c1aafa75e70deac2e7b/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zh3jo9ql07/image/small" group-title="⚽ BÓNG ĐÁ" , 19:30 30/11 ⚽ 🔥 Croatia U17 vs Uruguay U17 (Nhà đài)
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://lilive1.eu.cc/live/be440a41430e6f173bc9c10572bbdf74/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergphonwjr8k0/image/small" group-title="⚽ BÓNG ĐÁ" , 19:30 30/11 ⚽ 🔥 Italy U17 vs Tajikistan U17 (BLV LÝ LẠNH LÙNG) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/86c2a516c2df4911bbfe24fe75edab3b/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergphonwjr8k0/image/small" group-title="⚽ BÓNG ĐÁ" , 19:30 30/11 ⚽ 🔥 Italy U17 vs Tajikistan U17 (BLV LÝ LẠNH LÙNG) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/86c2a516c2df4911bbfe24fe75edab3b/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergphonwjr8k0/image/small" group-title="⚽ BÓNG ĐÁ" , 19:30 30/11 ⚽ 🔥 Italy U17 vs Tajikistan U17 (Nhà đài)
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://lilive1.eu.cc/live/60488d2619d4167ecdc1ae51ab5a6bb3/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/x7lm7phkg8om2wd/image/small" group-title="⚽ BÓNG ĐÁ" , 20:00 30/11 ⚽ 🔥 Brazil U17 vs Mozambique U17 (BLV LÃM LÀNG) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/481c202737744336b30950a044c580d0/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/x7lm7phkg8om2wd/image/small" group-title="⚽ BÓNG ĐÁ" , 20:00 30/11 ⚽ 🔥 Brazil U17 vs Mozambique U17 (BLV LÃM LÀNG) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/481c202737744336b30950a044c580d0/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/x7lm7phkg8om2wd/image/small" group-title="⚽ BÓNG ĐÁ" , 20:00 30/11 ⚽ 🔥 Brazil U17 vs Mozambique U17 (Nhà đài)
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://lilive1.eu.cc/live/f74d690bd2fe0417ed87828046ee9686/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7hwy4kqdyj/image/small" group-title="⚽ BÓNG ĐÁ" , 20:30 30/11 ⚽ 🔥 Bỉ U17 vs Ả Rập Xê Út U17 (BLV LÝ LẦY LỘI) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/171f4ca253434a5aa169ccb2a10f26dd/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7hwy4kqdyj/image/small" group-title="⚽ BÓNG ĐÁ" , 20:30 30/11 ⚽ 🔥 Bỉ U17 vs Ả Rập Xê Út U17 (BLV LÝ LẦY LỘI) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/171f4ca253434a5aa169ccb2a10f26dd/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7hwy4kqdyj/image/small" group-title="⚽ BÓNG ĐÁ" , 20:30 30/11 ⚽ 🔥 Bỉ U17 vs Ả Rập Xê Út U17 (Nhà đài)
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://lilive1.eu.cc/live/78a9c876dde778bf1bf494c8b87d461b/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/x7lm7phkkxjm2wd/image/small" group-title="⚽ BÓNG ĐÁ" , 22:00 30/11 ⚽ 🔥 Mexico U17 vs Argentina U17 (BLV LÝ LIỀU LĨNH) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/x7lm7phkkxjm2wd/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 22:00 30/11 ⚽ 🔥 Mexico U17 vs Argentina U17 (BLV LÝ LIỀU LĨNH) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/d335dd8ef17e4a11bf2f9f3b8fed5220/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/x7lm7phkkxjm2wd/image/small" group-title="⚽ BÓNG ĐÁ" , 22:00 30/11 ⚽ 🔥 Mexico U17 vs Argentina U17 (BLV LÝ LIỀU LĨNH) (HD2) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/x7lm7phkkxjm2wd/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 22:00 30/11 ⚽ 🔥 Mexico U17 vs Argentina U17 (BLV LÝ LIỀU LĨNH) (HD2) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull1.digitalcdn.net/live/d335dd8ef17e4a11bf2f9f3b8fed5220/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2gh4elvm0ve/image/small" group-title="⚽ BÓNG ĐÁ" , 22:30 30/11 ⚽ 🔥 Tây Ban Nha U17 vs Uzbekistan U17 (BLV LÝ LONG) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2gh4elvm0ve/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 22:30 30/11 ⚽ 🔥 Tây Ban Nha U17 vs Uzbekistan U17 (BLV LÝ LONG) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/dc77535f3f5b4483b033de523bf993d3/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2gh4elvm0ve/image/small" group-title="⚽ BÓNG ĐÁ" , 22:30 30/11 ⚽ 🔥 Tây Ban Nha U17 vs Uzbekistan U17 (BLV LÝ LONG) (HD2) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2gh4elvm0ve/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 22:30 30/11 ⚽ 🔥 Tây Ban Nha U17 vs Uzbekistan U17 (BLV LÝ LONG) (HD2) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull1.digitalcdn.net/live/dc77535f3f5b4483b033de523bf993d3/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/x7lm7phkw15m2wd/image/small" group-title="⚽ BÓNG ĐÁ" , 23:00 30/11 ⚽ 🔥 Goztepe vs Trabzonspor (BLV LÝ LẦY LỘI) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/x7lm7phkw15m2wd/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 23:00 30/11 ⚽ 🔥 Goztepe vs Trabzonspor (BLV LÝ LẦY LỘI) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/3a2ec54dbe184957b05e827bca988396/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/x7lm7phkw15m2wd/image/small" group-title="⚽ BÓNG ĐÁ" , 23:00 30/11 ⚽ 🔥 Goztepe vs Trabzonspor (BLV LÝ LẦY LỘI) (HD2) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/x7lm7phkw15m2wd/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 23:00 30/11 ⚽ 🔥 Goztepe vs Trabzonspor (BLV LÝ LẦY LỘI) (HD2) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull1.digitalcdn.net/live/3a2ec54dbe184957b05e827bca988396/index.m3u8
 
@@ -199,30 +143,6 @@ https://pull.digitalcdn.net/live/527fe9f0b1ac4287b7aff213cb4093fa/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l7oqdehnoj4r510/image/small" group-title="⚽ BÓNG ĐÁ" , 23:00 01/12 ⚽ 🔥 Balikesirspor vs Istanbulspor (BLV LÝ LẦY LỘI) (HD2) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull1.digitalcdn.net/live/527fe9f0b1ac4287b7aff213cb4093fa/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/3/36/Logo_t%E1%BB%89nh_T%C3%A2y_Ninh_%282026%29.png/250px-Logo_t%E1%BB%89nh_T%C3%A2y_Ninh_%282026%29.png" group-title="🏐 BÓNG CHUYỀN" , 14:30 30/11 🏐 🔥 Tây Ninh vs Quân Đội (BLV LÝ LIỀU LĨNH) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/eaad7c0109bf45cf87fe4a8e6a3c3be0/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/3/36/Logo_t%E1%BB%89nh_T%C3%A2y_Ninh_%282026%29.png/250px-Logo_t%E1%BB%89nh_T%C3%A2y_Ninh_%282026%29.png" group-title="🏐 BÓNG CHUYỀN" , 14:30 30/11 🏐 🔥 Tây Ninh vs Quân Đội (BLV LÝ LIỀU LĨNH) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/eaad7c0109bf45cf87fe4a8e6a3c3be0/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/6/68/Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png/250px-Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png" group-title="🏐 BÓNG CHUYỀN" , 16:30 30/11 🏐 🔥 Vĩnh Long vs Quân Đội (BLV LÃM LÀNG) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/73088eda82924503bc2593828a0455e8/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/6/68/Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png/250px-Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png" group-title="🏐 BÓNG CHUYỀN" , 16:30 30/11 🏐 🔥 Vĩnh Long vs Quân Đội (BLV LÃM LÀNG) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/73088eda82924503bc2593828a0455e8/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/1/12/Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg.png " group-title="🏐 BÓNG CHUYỀN" , 19:30 30/11 🏐 🔥 Tp Hồ Chí Minh vs Thanh Hóa (BLV LÝ LIỀU LĨNH) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/4494f07408ca47fe885a3cf852dd5e9a/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/1/12/Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg.png " group-title="🏐 BÓNG CHUYỀN" , 19:30 30/11 🏐 🔥 Tp Hồ Chí Minh vs Thanh Hóa (BLV LÝ LIỀU LĨNH) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/4494f07408ca47fe885a3cf852dd5e9a/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/f/f6/Emblem_of_Da_Nang_City.png/250px-Emblem_of_Da_Nang_City.png" group-title="🏐 BÓNG CHUYỀN" , 14:00 01/12 🏐 🔥 Đà Nẵng vs Khành Hòa (BLV LÃM LÀNG) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
