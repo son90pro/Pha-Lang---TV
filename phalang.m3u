@@ -1,10 +1,10 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph9nzr8k0/image/small" group-title="⚽ BÓNG ĐÁ" , 18:30 10/12 ⚽ 🔥 Lion City vs Persib Bandung (BLV LÝ LẦY LỘI) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph9nzr8k0/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 18:30 10/12 ⚽ 🔥 Lion City vs Persib Bandung (BLV LÝ LẦY LỘI) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/ec0d5a30413c4c1b97c31ddc31cbb310/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph9nzr8k0/image/small" group-title="⚽ BÓNG ĐÁ" , 18:30 10/12 ⚽ 🔥 Lion City vs Persib Bandung (BLV LÝ LẦY LỘI) (HD2) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph9nzr8k0/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 18:30 10/12 ⚽ 🔥 Lion City vs Persib Bandung (BLV LÝ LẦY LỘI) (HD2) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull1.digitalcdn.net/live/ec0d5a30413c4c1b97c31ddc31cbb310/index.m3u8
 
@@ -159,22 +159,6 @@ https://pull.digitalcdn.net/live/8624b9fa1c7d4056935cdb533a362b1a/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/8yomo4h2z17q0j6/image/small" group-title="⚽ BÓNG ĐÁ" , 23:00 11/12 ⚽ 🔥 Al Wehdat vs Al-Salt (BLV LÝ LÈO) (HD2) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull1.digitalcdn.net/live/8624b9fa1c7d4056935cdb533a362b1a/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Logo_Hanoi.png/250px-Logo_Hanoi.png" group-title="🏐 BÓNG CHUYỀN" , 14:00 10/12 🏐 🔥 Hà Nội vs Tây Ninh (BLV LÃM LÀNG) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/689017a0345e45e5a2de31a972f75526/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Logo_Hanoi.png/250px-Logo_Hanoi.png" group-title="🏐 BÓNG CHUYỀN" , 14:00 10/12 🏐 🔥 Hà Nội vs Tây Ninh (BLV LÃM LÀNG) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/689017a0345e45e5a2de31a972f75526/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/B%E1%BB%99_C%C3%B4ng_an_Vi%E1%BB%87t_Nam.png/330px-B%E1%BB%99_C%C3%B4ng_an_Vi%E1%BB%87t_Nam.png" group-title="🏐 BÓNG CHUYỀN" , 16:30 10/12 🏐 🔥 Công An Nhân Dân vs Ninh Bình (BLV LÝ LIỀU LĨNH) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/3a794606b74341b88b73ee2d6879804a/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/B%E1%BB%99_C%C3%B4ng_an_Vi%E1%BB%87t_Nam.png/330px-B%E1%BB%99_C%C3%B4ng_an_Vi%E1%BB%87t_Nam.png" group-title="🏐 BÓNG CHUYỀN" , 16:30 10/12 🏐 🔥 Công An Nhân Dân vs Ninh Bình (BLV LÝ LIỀU LĨNH) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/3a794606b74341b88b73ee2d6879804a/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/6wWfI3zB-jm1g2SD5.png" group-title="🏐 BÓNG CHUYỀN" , 23:30 10/12 🏐 🔥 Eczacibasi Women vs Alianza Lima Women (BLV LÝ LIỀU LĨNH) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
