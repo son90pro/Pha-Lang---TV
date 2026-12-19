@@ -1,29 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phel7m2wd/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 02:45 20/12 ⚽ 🔥 AS Roma vs Juventus (BLV LÝ LÈO) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/4cd1ee7116a6446a8ce35c3f4143cd17/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phel7m2wd/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 02:45 20/12 ⚽ 🔥 AS Roma vs Juventus (BLV LÝ LÈO) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/4cd1ee7116a6446a8ce35c3f4143cd17/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 03:00 20/12 ⚽ 🔥 Barcelona vs Real Sociedad (BLV LÝ LA LÀNG) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/9125bb1c22a841fa9a6ce5af7e8b3b8b/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 03:00 20/12 ⚽ 🔥 Barcelona vs Real Sociedad (BLV LÝ LA LÀNG) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/9125bb1c22a841fa9a6ce5af7e8b3b8b/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh38ypmoep/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 03:00 20/12 ⚽ 🔥 Saint-Pierre Milizac vs PSG (BLV LÝ LẦY LỘI) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/8e51d81e4e9940d5be1080ddf507f6d6/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh38ypmoep/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 03:00 20/12 ⚽ 🔥 Saint-Pierre Milizac vs PSG (BLV LÝ LẦY LỘI) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/8e51d81e4e9940d5be1080ddf507f6d6/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hlp2lrz84/image/small" group-title="⚽ BÓNG ĐÁ" , 15:30 20/12 ⚽ 🔥 Arema vs Persib Bandung (BLV LÝ LÈO) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/8d603d749d0a47209be241550c2717e6/index.m3u8
