@@ -1,5 +1,13 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/f/f6/Emblem_of_Da_Nang_City.png/250px-Emblem_of_Da_Nang_City.png" group-title="🏐 BÓNG CHUYỀN" , 🔴 13:00 21/12 🏐 🔥 Trẻ Đà Nẵng vs Quân Khu 3 (BLV LÃM LÀNG) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/e0b8fe77a9384df19473b2f97a935a28/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/f/f6/Emblem_of_Da_Nang_City.png/250px-Emblem_of_Da_Nang_City.png" group-title="🏐 BÓNG CHUYỀN" , 🔴 13:00 21/12 🏐 🔥 Trẻ Đà Nẵng vs Quân Khu 3 (BLV LÃM LÀNG) (HD2) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull1.digitalcdn.net/live/e0b8fe77a9384df19473b2f97a935a28/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/y0or5jhe91wqwzv/image/small" group-title="⚽ BÓNG ĐÁ" , 16:30 21/12 ⚽ 🔥 Chinland FC vs Shan United (BLV LÝ LẠNH LÙNG) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/097fb3f31c9c46e7bd6b2bc0bd739394/index.m3u8
@@ -151,14 +159,6 @@ https://pull.digitalcdn.net/live/47779b5d58074f999e5e0ba5cfdc7e54/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phyovm2wd/image/small" group-title="⚽ BÓNG ĐÁ" , 22:30 22/12 ⚽ 🔥 Basaksehir FK vs Bursaspor (BLV LÝ LÈO) (HD2) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull1.digitalcdn.net/live/47779b5d58074f999e5e0ba5cfdc7e54/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/f/f6/Emblem_of_Da_Nang_City.png/250px-Emblem_of_Da_Nang_City.png" group-title="🏐 BÓNG CHUYỀN" , 13:00 21/12 🏐 🔥 Trẻ Đà Nẵng vs Quân Khu 3 (BLV LÃM LÀNG) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/e0b8fe77a9384df19473b2f97a935a28/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/f/f6/Emblem_of_Da_Nang_City.png/250px-Emblem_of_Da_Nang_City.png" group-title="🏐 BÓNG CHUYỀN" , 13:00 21/12 🏐 🔥 Trẻ Đà Nẵng vs Quân Khu 3 (BLV LÃM LÀNG) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/e0b8fe77a9384df19473b2f97a935a28/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/7/7d/Logo_t%E1%BB%89nh_V%C4%A9nh_Long.svg/250px-Logo_t%E1%BB%89nh_V%C4%A9nh_Long.svg.png" group-title="🏐 BÓNG CHUYỀN" , 15:00 21/12 🏐 🔥 Vĩnh Long vs Trẻ BC THông Tin BD19 (BLV LÝ LIỀU LĨNH) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
