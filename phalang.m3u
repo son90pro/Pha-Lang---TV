@@ -1,5 +1,13 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://inviva.vn/wp-content/uploads/2026/04/logo-cong-an-vector-03.png" group-title="🏐 BÓNG CHUYỀN" , 🔴 13:00 23/12 🏐 🔥 Công An Phú Thọ vs Quân Khu 3 (BLV LÃM LÀNG) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/f9941a789eca4a5d81ff4d91f01fb65a/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://inviva.vn/wp-content/uploads/2026/04/logo-cong-an-vector-03.png" group-title="🏐 BÓNG CHUYỀN" , 🔴 13:00 23/12 🏐 🔥 Công An Phú Thọ vs Quân Khu 3 (BLV LÃM LÀNG) (HD2) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull1.digitalcdn.net/live/f9941a789eca4a5d81ff4d91f01fb65a/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7h1381qdyj/image/small" group-title="⚽ BÓNG ĐÁ" , 15:30 23/12 ⚽ 🔥 Madura United vs Persita (BLV LÝ LÈO) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/c669476be1cd47719f49bfa30df70ca8/index.m3u8
@@ -119,14 +127,6 @@ https://pull.digitalcdn.net/live/87200d5f5b4d4303bf43bcc38970a082/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllhy0dqvy9/image/small" group-title="⚽ BÓNG ĐÁ" , 23:00 24/12 ⚽ 🔥 Trabzonspor vs Sebat Genclikspor (BLV LÝ LẠNH LÙNG) (HD2) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull1.digitalcdn.net/live/87200d5f5b4d4303bf43bcc38970a082/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://inviva.vn/wp-content/uploads/2026/04/logo-cong-an-vector-03.png" group-title="🏐 BÓNG CHUYỀN" , 13:00 23/12 🏐 🔥 Công An Phú Thọ vs Quân Khu 3 (BLV LÃM LÀNG) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/f9941a789eca4a5d81ff4d91f01fb65a/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://inviva.vn/wp-content/uploads/2026/04/logo-cong-an-vector-03.png" group-title="🏐 BÓNG CHUYỀN" , 13:00 23/12 🏐 🔥 Công An Phú Thọ vs Quân Khu 3 (BLV LÃM LÀNG) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/f9941a789eca4a5d81ff4d91f01fb65a/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/vi/a/a1/Logo_C%E1%BA%A3ng_H%E1%BA%A3i_Ph%C3%B2ng.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=original" group-title="🏐 BÓNG CHUYỀN" , 15:00 23/12 🏐 🔥 Cảng Hải Phòng vs Trẻ BC THông Tin BD19 (BLV LÝ LIỀU LĨNH) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
