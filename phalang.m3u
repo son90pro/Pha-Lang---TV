@@ -1,12 +1,28 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh4nvdmoep/image/small" group-title="⚽ BÓNG ĐÁ" , 16:00 27/12 ⚽ 🔥 Adelaide United vs Central Coast Mariners (BLV LÝ LẦY LỘI) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh4nvdmoep/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 16:00 27/12 ⚽ 🔥 Adelaide United vs Central Coast Mariners (BLV LÝ LẦY LỘI) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/af63250e680f4d04af7c2aeeb2e70c23/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh4nvdmoep/image/small" group-title="⚽ BÓNG ĐÁ" , 16:00 27/12 ⚽ 🔥 Adelaide United vs Central Coast Mariners (BLV LÝ LẦY LỘI) (HD2) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh4nvdmoep/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 16:00 27/12 ⚽ 🔥 Adelaide United vs Central Coast Mariners (BLV LÝ LẦY LỘI) (HD2) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull1.digitalcdn.net/live/af63250e680f4d04af7c2aeeb2e70c23/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/9/96/Logo_t%E1%BB%89nh_H%C3%A0_T%C4%A9nh.svg/250px-Logo_t%E1%BB%89nh_H%C3%A0_T%C4%A9nh.svg.png" group-title="🏐 BÓNG CHUYỀN" , 🔴 15:00 27/12 🏐 🔥 TP.Đồng Nai vs Hà Tĩnh (BLV LÃM LÀNG) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/a9c9df00719948d591b735c71e0e2522/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/9/96/Logo_t%E1%BB%89nh_H%C3%A0_T%C4%A9nh.svg/250px-Logo_t%E1%BB%89nh_H%C3%A0_T%C4%A9nh.svg.png" group-title="🏐 BÓNG CHUYỀN" , 🔴 15:00 27/12 🏐 🔥 TP.Đồng Nai vs Hà Tĩnh (BLV LÃM LÀNG) (HD2) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull1.digitalcdn.net/live/a9c9df00719948d591b735c71e0e2522/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/6/68/Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png/250px-Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png" group-title="🏐 BÓNG CHUYỀN" , 🔴 17:00 27/12 🏐 🔥 Vĩnh Long vs Trẻ Đà Nẵng (BLV LÝ LIỀU LĨNH) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/10001ff14932446281807a786b9cd461/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/6/68/Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png/250px-Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png" group-title="🏐 BÓNG CHUYỀN" , 🔴 17:00 27/12 🏐 🔥 Vĩnh Long vs Trẻ Đà Nẵng (BLV LÝ LIỀU LĨNH) (HD2) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull1.digitalcdn.net/live/10001ff14932446281807a786b9cd461/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh61z5m7vx/image/small" group-title="⚽ BÓNG ĐÁ" , 18:00 27/12 ⚽ 🔥 Chonburi FC vs Sukhothai (BLV LÝ LÈO) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
@@ -151,38 +167,6 @@ https://pull.digitalcdn.net/live/14972a42d8004dc8b9c4b9ffc3c74e0c/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/y0or5jhl59lqwzv/image/small" group-title="⚽ BÓNG ĐÁ" , 22:00 28/12 ⚽ 🔥 El Gounah vs Ghazl El Mahallah (BLV LÃM LÀNG) (HD2) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull1.digitalcdn.net/live/14972a42d8004dc8b9c4b9ffc3c74e0c/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png" group-title="🏐 BÓNG CHUYỀN" , 11:05 27/12 🏐 🔥 Gunma Green Wings (CLB của Thanh Thúy) vs NEC Red Rockets (BLV LÝ LIỀU LĨNH) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/d29b8b7db69d45a8b5a2c283c499b985/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png" group-title="🏐 BÓNG CHUYỀN" , 11:05 27/12 🏐 🔥 Gunma Green Wings (CLB của Thanh Thúy) vs NEC Red Rockets (BLV LÝ LIỀU LĨNH) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/d29b8b7db69d45a8b5a2c283c499b985/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/0rpuWOAr-6FZ2yXJ6.png" group-title="🏐 BÓNG CHUYỀN" , 12:05 27/12 🏐 🔥 Astemo Rivale Ibaraki vs Okayama Seagulls (CLB của Bích Thủy) (BLV LÃM LÀNG) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/0eb4c016cb1d48228036cdbed7945ba5/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/0rpuWOAr-6FZ2yXJ6.png" group-title="🏐 BÓNG CHUYỀN" , 12:05 27/12 🏐 🔥 Astemo Rivale Ibaraki vs Okayama Seagulls (CLB của Bích Thủy) (BLV LÃM LÀNG) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/0eb4c016cb1d48228036cdbed7945ba5/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/c/c7/Logo_t%E1%BB%89nh_Th%C3%A1i_Nguy%C3%AAn.svg/250px-Logo_t%E1%BB%89nh_Th%C3%A1i_Nguy%C3%AAn.svg.png" group-title="🏐 BÓNG CHUYỀN" , 13:00 27/12 🏐 🔥 Trẻ Thông Tin vs Thái Nguyên (BLV LÝ LIỀU LĨNH) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/ff29cb4d970a49f087f41c51df4c82c7/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/c/c7/Logo_t%E1%BB%89nh_Th%C3%A1i_Nguy%C3%AAn.svg/250px-Logo_t%E1%BB%89nh_Th%C3%A1i_Nguy%C3%AAn.svg.png" group-title="🏐 BÓNG CHUYỀN" , 13:00 27/12 🏐 🔥 Trẻ Thông Tin vs Thái Nguyên (BLV LÝ LIỀU LĨNH) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/ff29cb4d970a49f087f41c51df4c82c7/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/9/96/Logo_t%E1%BB%89nh_H%C3%A0_T%C4%A9nh.svg/250px-Logo_t%E1%BB%89nh_H%C3%A0_T%C4%A9nh.svg.png" group-title="🏐 BÓNG CHUYỀN" , 15:00 27/12 🏐 🔥 TP.Đồng Nai vs Hà Tĩnh (BLV LÃM LÀNG) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/a9c9df00719948d591b735c71e0e2522/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/9/96/Logo_t%E1%BB%89nh_H%C3%A0_T%C4%A9nh.svg/250px-Logo_t%E1%BB%89nh_H%C3%A0_T%C4%A9nh.svg.png" group-title="🏐 BÓNG CHUYỀN" , 15:00 27/12 🏐 🔥 TP.Đồng Nai vs Hà Tĩnh (BLV LÃM LÀNG) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/a9c9df00719948d591b735c71e0e2522/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/90/TP_Ho_Chi_Minh_logo.png" group-title="🏐 BÓNG CHUYỀN" , 19:00 27/12 🏐 🔥 Bắc Ninh vs TP.Hồ Chí Minh (BLV LÃM LÀNG) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
