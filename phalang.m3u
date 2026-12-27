@@ -1,44 +1,28 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kdj2ryoh30zq1zp/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 21:00 27/12 ⚽ 🔥 Coventry City vs Chelsea (BLV LÝ LONG) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/8c26cb27b5cd4fb4850f8b45242ac8d4/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kdj2ryoh30zq1zp/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 21:00 27/12 ⚽ 🔥 Coventry City vs Chelsea (BLV LÝ LONG) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/8c26cb27b5cd4fb4850f8b45242ac8d4/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehwlor510/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 21:00 27/12 ⚽ 🔥 Catanzaro vs Empoli (BLV LÝ LÈO) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/2bcc08682a1a4769bcf8d1c87a096208/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehwlor510/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 21:00 27/12 ⚽ 🔥 Catanzaro vs Empoli (BLV LÝ LÈO) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/2bcc08682a1a4769bcf8d1c87a096208/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/90/TP_Ho_Chi_Minh_logo.png" group-title="🏐 BÓNG CHUYỀN" , 🔴 19:00 27/12 🏐 🔥 Bắc Ninh vs TP.Hồ Chí Minh (BLV LÃM LÀNG) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/5b9461dc1ca04bad8381f5a20d7a225e/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/90/TP_Ho_Chi_Minh_logo.png" group-title="🏐 BÓNG CHUYỀN" , 🔴 19:00 27/12 🏐 🔥 Bắc Ninh vs TP.Hồ Chí Minh (BLV LÃM LÀNG) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/5b9461dc1ca04bad8381f5a20d7a225e/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/318q66hoklkqo9j/image/small" group-title="⚽ BÓNG ĐÁ" , 23:00 27/12 ⚽ 🔥 Al Nassr vs Al-Wasl (BLV LÃM LÀNG) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/318q66hoklkqo9j/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 23:00 27/12 ⚽ 🔥 Al Nassr vs Al-Wasl (BLV LÃM LÀNG) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/a184f751e9ac41a8967ff82891feb526/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/318q66hoklkqo9j/image/small" group-title="⚽ BÓNG ĐÁ" , 23:00 27/12 ⚽ 🔥 Al Nassr vs Al-Wasl (BLV LÃM LÀNG) (HD2) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/318q66hoklkqo9j/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 23:00 27/12 ⚽ 🔥 Al Nassr vs Al-Wasl (BLV LÃM LÀNG) (HD2) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull1.digitalcdn.net/live/a184f751e9ac41a8967ff82891feb526/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="⚽ BÓNG ĐÁ" , 23:30 27/12 ⚽ 🔥 Man Utd vs Nott'm Forest (BLV LÝ LA LÀNG) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 23:30 27/12 ⚽ 🔥 Manchester United vs Nottingham Forest (BLV LÝ LA LÀNG (fan MU)) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/de811b967b094c419042c825114b397e/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="⚽ BÓNG ĐÁ" , 23:30 27/12 ⚽ 🔥 Man Utd vs Nott'm Forest (BLV LÝ LA LÀNG) (HD2) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 23:30 27/12 ⚽ 🔥 Manchester United vs Nottingham Forest (BLV LÝ LA LÀNG (fan MU)) (HD2) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull1.digitalcdn.net/live/de811b967b094c419042c825114b397e/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 23:30 27/12 ⚽ 🔥 Manchester United vs Nottingham Forest (BLV LÝ LONG (Anti fan MU)) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/dc3ea008795d487ebc5b415172bbe65a/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 23:30 27/12 ⚽ 🔥 Manchester United vs Nottingham Forest (BLV LÝ LONG (Anti fan MU)) (HD2) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull1.digitalcdn.net/live/dc3ea008795d487ebc5b415172bbe65a/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh99yr1ge/image/small" group-title="⚽ BÓNG ĐÁ" , 00:30 28/12 ⚽ 🔥 KAA Gent vs Royal Antwerp (BLV LÝ LẠNH LÙNG) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
@@ -47,14 +31,6 @@ https://pull.digitalcdn.net/live/1b83f302155742fbbb7de0fc5d7d584f/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh99yr1ge/image/small" group-title="⚽ BÓNG ĐÁ" , 00:30 28/12 ⚽ 🔥 KAA Gent vs Royal Antwerp (BLV LÝ LẠNH LÙNG) (HD2) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull1.digitalcdn.net/live/1b83f302155742fbbb7de0fc5d7d584f/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/56ypq3nhdj6md7o/image/small" group-title="⚽ BÓNG ĐÁ" , 01:30 28/12 ⚽ 🔥 Sampdoria vs Verona (BLV LÝ LONG) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/7c3f23e98fbf4401b84ecf7c84355d65/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/56ypq3nhdj6md7o/image/small" group-title="⚽ BÓNG ĐÁ" , 01:30 28/12 ⚽ 🔥 Sampdoria vs Verona (BLV LÝ LONG) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/7c3f23e98fbf4401b84ecf7c84355d65/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehzkpr510/image/small" group-title="⚽ BÓNG ĐÁ" , 02:00 28/12 ⚽ 🔥 Crystal Palace vs Arsenal (BLV LÝ LA LÀNG) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
