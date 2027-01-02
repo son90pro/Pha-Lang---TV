@@ -1,21 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh954r1ge/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 00:30 02/01 ⚽ 🔥 Burnley vs Sheffield United (BLV LÝ LÈO) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/1e28521a2cbe45b196b8414c108f2be9/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh954r1ge/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 00:30 02/01 ⚽ 🔥 Burnley vs Sheffield United (BLV LÝ LÈO) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/1e28521a2cbe45b196b8414c108f2be9/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phdv4m2wd/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 03:00 02/01 ⚽ 🔥 Leeds United vs Everton (BLV LÝ LONG) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/db0dd65e503241c99f5c7d101628858f/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phdv4m2wd/image/small" group-title="⚽ BÓNG ĐÁ" , 🔴 03:00 02/01 ⚽ 🔥 Leeds United vs Everton (BLV LÝ LONG) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/db0dd65e503241c99f5c7d101628858f/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlh650ryk0/image/small" group-title="⚽ BÓNG ĐÁ" , 15:40 02/01 ⚽ 🔥 Sydney FC vs Brisbane Roar (Phá Làng TV) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/64d0e04410ff464d8d218c1755f2c389/index.m3u8
