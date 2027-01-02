@@ -1,5 +1,13 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/GCVCfeyS-8pDUfQGg.png" group-title="🏐 BÓNG CHUYỀN" , 🔴 14:00 02/01 🏐 🔥 IBK W vs Hungkuk W (BLV LÃM LÀNG) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/eb29ceafc04e4307a68f9e34a1b81691/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/GCVCfeyS-8pDUfQGg.png" group-title="🏐 BÓNG CHUYỀN" , 🔴 14:00 02/01 🏐 🔥 IBK W vs Hungkuk W (BLV LÃM LÀNG) (HD2) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull1.digitalcdn.net/live/eb29ceafc04e4307a68f9e34a1b81691/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlh650ryk0/image/small" group-title="⚽ BÓNG ĐÁ" , 15:40 02/01 ⚽ 🔥 Sydney FC vs Brisbane Roar (Phá Làng TV) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/64d0e04410ff464d8d218c1755f2c389/index.m3u8
@@ -168,29 +176,13 @@ https://pull.digitalcdn.net/live/5e128cda67c64b609ad5f9822b17992a/index.m3u8
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull1.digitalcdn.net/live/5e128cda67c64b609ad5f9822b17992a/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/Slt5D1Cr-h682SIu5.png" group-title="🏐 BÓNG CHUYỀN" , 10:05 02/01 🏐 🔥 Osaka Marvelous W vs Himeji Victorina W (BLV LÃM LÀNG) [geo]
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/4Iy0qY9r-00cxMtCc.png" group-title="🏐 BÓNG CHUYỀN" , 15:05 02/01 🏐 🔥 Osaka Bluteon vs Hokkaido Yellow Stars (BLV LÝ LIỀU LĨNH) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/ca639e900e1c4644bae4a427b1ffda8b/index.m3u8
+https://pull.digitalcdn.net/live/3bf006da52f142d2949c2998ee7a7ac9/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/Slt5D1Cr-h682SIu5.png" group-title="🏐 BÓNG CHUYỀN" , 10:05 02/01 🏐 🔥 Osaka Marvelous W vs Himeji Victorina W (BLV LÃM LÀNG) (HD2) [geo]
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/4Iy0qY9r-00cxMtCc.png" group-title="🏐 BÓNG CHUYỀN" , 15:05 02/01 🏐 🔥 Osaka Bluteon vs Hokkaido Yellow Stars (BLV LÝ LIỀU LĨNH) (HD2) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/ca639e900e1c4644bae4a427b1ffda8b/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/ENwp1zyS-6FZ2yXJ6.png" group-title="🏐 BÓNG CHUYỀN" , 12:05 02/01 🏐 🔥 Denso Airybees vs Gunma Green Wings (CLB của Thanh Thúy) (BLV LÝ LIỀU LĨNH) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/21be0b6ad3b54163b03bf94b08834c24/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/ENwp1zyS-6FZ2yXJ6.png" group-title="🏐 BÓNG CHUYỀN" , 12:05 02/01 🏐 🔥 Denso Airybees vs Gunma Green Wings (CLB của Thanh Thúy) (BLV LÝ LIỀU LĨNH) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/21be0b6ad3b54163b03bf94b08834c24/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/GCVCfeyS-8pDUfQGg.png" group-title="🏐 BÓNG CHUYỀN" , 14:00 02/01 🏐 🔥 IBK W vs Hungkuk W (BLV LÃM LÀNG) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/eb29ceafc04e4307a68f9e34a1b81691/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/GCVCfeyS-8pDUfQGg.png" group-title="🏐 BÓNG CHUYỀN" , 14:00 02/01 🏐 🔥 IBK W vs Hungkuk W (BLV LÃM LÀNG) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/eb29ceafc04e4307a68f9e34a1b81691/index.m3u8
+https://pull1.digitalcdn.net/live/3bf006da52f142d2949c2998ee7a7ac9/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/YRICRqzB-A3UKTsyj.png" group-title="🏐 BÓNG CHUYỀN" , 18:00 02/01 🏐 🔥 Vakifbank W vs Goztepe W (BLV LÝ LIỀU LĨNH) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
